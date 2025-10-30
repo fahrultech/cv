@@ -21,6 +21,10 @@
             <?php foreach ($work_experience as $job): ?>
                 <article class="crosscert">
                     <div class="company">
+                        <?php if (!empty($job['logo'])): ?>
+                            <img width="35px" height="35px" style="margin-right: 7px;" src="<?= base_url($job['logo']) ?>"
+                                 alt="<?= esc($job['company_name']) ?>"/>
+                        <?php endif; ?>
                         <div class="company-detail">
                             <h2 style="margin-bottom: 10px;"><?= esc($job['job_title']) ?></h2>
                             <h5 class="company-name"><?= esc($job['company_name']) ?></h5>
