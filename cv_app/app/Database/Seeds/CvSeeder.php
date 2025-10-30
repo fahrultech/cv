@@ -28,6 +28,7 @@ class CvSeeder extends Seeder
                 'location' => '',
                 'description' => 'Currently working on self-initiated projects and freelance focused on Large Language Models (LLMs), generative media, and AI automation tools.',
                 'tech_stack' => 'LangChain · GPT-4 · LLaMA · DeepSeek · Ollama · LM Studio · Stable Diffusion · ComfyUI · GPT Engineer · Replit · FaceFusion',
+                'logo' => null,
             ],
             [
                 'job_title' => 'Fullstack Web Developer - Contractor',
@@ -37,6 +38,7 @@ class CvSeeder extends Seeder
                 'location' => 'Seoul, Korea (Remote)',
                 'description' => 'Worked on building CertManager, a certificate management system for handling SSL/TLS lifecycle, integrating deeply with DigiCert’s API to streamline ordering, issuing, and managing digital certificates.',
                 'tech_stack' => 'Frontend: HTML, CSS, React / Next.Js, Backend: Django, Django Rest Framework, Database: PostgreSQL',
+                'logo' => 'images/cc_01.png',
             ],
         ];
         $this->db->table('work_experience')->insertBatch($work_experience);
